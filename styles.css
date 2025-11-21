@@ -1,0 +1,51 @@
+body {
+  font-family: 'Segoe UI', Helvetica, Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(145deg, #1e1e2f, #252542);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100vh;
+}
+
+.title {
+  margin-top: 50px;
+  font-size: 42px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.timer {
+  display: flex;
+  gap: 25px;
+  margin-top: 60px;
+  padding: 30px 40px;
+  background: rgba(255,255,255,0.06);
+  border-radius: 25px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.35);
+  backdrop-filter: blur(10px);
+}
+
+.field {
+  text-align: center;
+  padding: 10px 20px;
+}
+
+.value {
+  font-size: 60px;
+  font-weight: 700;
+  display: block;
+  line-height: 1;
+  letter-spacing: 1px;
+}
+
+.label {
+  font-size: 16px;
+  opacity: 0.8;
+  margin-top: 8px;
+  letter-spacing: 1px;
+  color: #d0d0d0;
+}
